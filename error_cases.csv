@@ -1,0 +1,11 @@
+id,text_snippet,true_state,pred_state,true_intensity,pred_intensity,combined_confidence,failure_reason,suggested_fix
+826,"ended up clear enough to plan, but ocean audio was nice.",focused,calm,4,2,0.21503152000996772,label_noise_or_subtle_context,Use active learning to re-check uncertain and low-agreement samples.
+481,Honestly mind was all over teh place.,restless,focused,1,1,0.23920618670132532,conflicted_reflection,Use sequence-aware cues and add a contradiction feature for mixed narratives.
+946,"started off more tired than i expected, but this was better than yesterday.",overwhelmed,mixed,4,4,0.2411044311430539,ambiguous_language,Add sentence-level polarity features to separate opposite clauses.
+609,by the end felt good for a moment.,focused,calm,5,5,0.26466021137119666,missing_metadata,Use confidence-aware imputation and ask for critical missing signals.
+778,okay session,mixed,calm,1,5,0.2707239967311105,very_short_text,Route short texts to a lightweight follow-up question before final prediction.
+678,Honestly felt good for a moment. Later it changed mind was all over the place.,calm,restless,5,5,0.28056795761623765,conflicting_signals,Add rules for high-stress/high-energy conflict before action mapping.
+735,a little lighter,restless,neutral,4,1,0.2499433980373792,conflicted_reflection,Use sequence-aware cues and add a contradiction feature for mixed narratives.
+762,"after the session i felt clear enough to plan, but my breathing slowed for a moment. ...",focused,calm,4,2,0.2523974108566934,conflicted_reflection,Use sequence-aware cues and add a contradiction feature for mixed narratives.
+767,by the end kinda calm now.,restless,focused,3,3,0.2662278495319784,label_noise_or_subtle_context,Use active learning to re-check uncertain and low-agreement samples.
+1011,for a while i was mostly the same. sleep probably affected it.,neutral,mixed,1,4,0.26671242813861495,label_noise_or_subtle_context,Use active learning to re-check uncertain and low-agreement samples.

@@ -1,0 +1,42 @@
+{
+  "ablation": {
+    "text_only": {
+      "state_accuracy": 0.6375,
+      "state_f1_macro": 0.63570575784405,
+      "intensity_accuracy": 0.20833333333333334,
+      "intensity_f1_macro": 0.20137847985023774,
+      "intensity_mae": 1.5
+    },
+    "text_plus_metadata": {
+      "state_accuracy": 0.6041666666666666,
+      "state_f1_macro": 0.6038188894622489,
+      "intensity_accuracy": 0.2125,
+      "intensity_f1_macro": 0.20666367584983383,
+      "intensity_mae": 1.5791666666666666
+    }
+  },
+  "feature_group_share_state_model": {
+    "text_share": 0.9857247543491806,
+    "metadata_share": 0.014275245646056593
+  },
+  "uncertainty": {
+    "confidence_formula": "0.6 * state_max_proba + 0.4 * intensity_max_proba",
+    "uncertain_rule": "confidence < val_q30 or state_margin < val_q20 or intensity_margin < val_q20",
+    "confidence_threshold": 0.33560692401394365,
+    "state_margin_threshold": 0.04978829709021251,
+    "intensity_margin_threshold": 0.023985024698349157,
+    "test_uncertain_rate": 0.425
+  },
+  "dataset": {
+    "train_rows": 1200,
+    "test_rows": 120,
+    "states": [
+      "calm",
+      "focused",
+      "mixed",
+      "neutral",
+      "overwhelmed",
+      "restless"
+    ]
+  }
+}
